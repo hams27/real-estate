@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سارة الحسني | وسيطة عقارات محترفة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">سارة</div>
+  <ul class="nav-links">
+    <li><a href="#properties">العقارات</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#about">عني</a></li>
+    <li><a href="#testimonials">آراء العملاء</a></li>
+    <li><a href="#contact" class="nav-cta">تواصل معي</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-texture"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-line"></div>
+      <span>وسيطة عقارات معتمدة · خبرة +15 سنة</span>
+    </div>
+    <h1>عقارك <em>الحلم</em><br>بانتظارك</h1>
+    <p class="hero-desc">وسيطة عقارات محترفة متخصصة في شراء وبيع أفضل العقارات. أساعدك تحقق هدفك العقاري بأفضل سعر وأقل وقت.</p>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">2B</div>
+        <div class="hero-stat-label">قيمة مبيعات</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">+15</div>
+        <div class="hero-stat-label">سنة خبرة</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">+500</div>
+        <div class="hero-stat-label">عقار ناجح</div>
+      </div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#contact" class="btn-gold">احجز استشارة مجانية</a>
+      <a href="#properties" class="btn-outline">تصفح العقارات</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="featured-prop-card">
+      <div class="prop-img-placeholder">
+        🏡
+        <div class="prop-badge-hero">مميز</div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-card-type">فيلا فاخرة</div>
+        <div class="prop-card-title">فيلا بالقاهرة الجديدة</div>
+        <div class="prop-card-loc">📍 التجمع الخامس، القاهرة</div>
+        <div class="prop-card-price">4,500,000 ج.م</div>
+        <div class="prop-card-feats">
+          <div class="prop-feat">🛏️ 5 غرف</div>
+          <div class="prop-feat">🚿 4 حمام</div>
+          <div class="prop-feat">📐 600 م²</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-trust-badges">
+      <div class="trust-badge">
+        <div class="trust-badge-icon">🏆</div>
+        <div class="trust-badge-text">أفضل وسيط 2024</div>
+      </div>
+      <div class="trust-badge">
+        <div class="trust-badge-icon">✅</div>
+        <div class="trust-badge-text">معتمدة رسمياً</div>
+      </div>
+      <div class="trust-badge">
+        <div class="trust-badge-icon">⭐</div>
+        <div class="trust-badge-text">تقييم 4.9/5</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPERTIES -->
+<section id="properties">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><div class="line"></div><span>العقارات المتاحة</span></div>
+    <h2 class="section-title">عقاراتنا <span style="color:var(--gold)">المميزة</span></h2>
+    <p class="section-sub">مجموعة مختارة بعناية من أفضل العقارات في أرقى مناطق مصر.</p>
+  </div>
+
+  <div class="filters-bar reveal">
+    <button class="filter-btn active" onclick="filterProps(this,'all')">الكل</button>
+    <button class="filter-btn" onclick="filterProps(this,'شقة')">شقق</button>
+    <button class="filter-btn" onclick="filterProps(this,'فيلا')">فيلات</button>
+    <button class="filter-btn" onclick="filterProps(this,'أرض')">أراضي</button>
+    <button class="filter-btn" onclick="filterProps(this,'تجاري')">تجاري</button>
+  </div>
+
+  <div class="props-grid" id="propsGrid">
+    <div class="prop-card reveal" data-type="فيلا">
+      <div class="prop-card-img">🏡<div class="prop-type-badge">فيلا</div><div class="prop-badge-featured">مميز</div></div>
+      <div class="prop-info">
+        <div class="prop-name">فيلا برج العرب الإسكندرية</div>
+        <div class="prop-loc">📍 الإسكندرية</div>
+        <div class="prop-price">4,500,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">🛏️ 5 غرف</div>
+          <div class="spec">🚿 4 حمام</div>
+          <div class="spec">📐 600 م²</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <div class="prop-card reveal reveal-delay-1" data-type="شقة">
+      <div class="prop-card-img">🏢<div class="prop-type-badge">شقة</div></div>
+      <div class="prop-info">
+        <div class="prop-name">شقة فاخرة بالزمالك</div>
+        <div class="prop-loc">📍 الزمالك، القاهرة</div>
+        <div class="prop-price">2,800,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">🛏️ 3 غرف</div>
+          <div class="spec">🚿 2 حمام</div>
+          <div class="spec">📐 250 م²</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <div class="prop-card reveal reveal-delay-2" data-type="شقة">
+      <div class="prop-card-img">🏬<div class="prop-type-badge">شقة فندقية</div></div>
+      <div class="prop-info">
+        <div class="prop-name">شقة فندقية بالشيخ زايد</div>
+        <div class="prop-loc">📍 الشيخ زايد، الجيزة</div>
+        <div class="prop-price">1,600,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">🛏️ 2 غرفة</div>
+          <div class="spec">🚿 2 حمام</div>
+          <div class="spec">📐 200 م²</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <div class="prop-card reveal" data-type="أرض">
+      <div class="prop-card-img">🏗️<div class="prop-type-badge">أرض</div></div>
+      <div class="prop-info">
+        <div class="prop-name">أرض سكنية بموقع ممتاز</div>
+        <div class="prop-loc">📍 التجمع الخامس، القاهرة</div>
+        <div class="prop-price">3,800,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">📐 1200 م²</div>
+          <div class="spec">🌳 واجهة</div>
+          <div class="spec">🛣️ زاوية</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <div class="prop-card reveal reveal-delay-1" data-type="تجاري">
+      <div class="prop-card-img">🏪<div class="prop-type-badge">تجاري</div></div>
+      <div class="prop-info">
+        <div class="prop-name">محل تجاري بموقع استراتيجي</div>
+        <div class="prop-loc">📍 الدقي، الجيزة</div>
+        <div class="prop-price">850,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">📐 120 م²</div>
+          <div class="spec">🏛️ قبو</div>
+          <div class="spec">🅿️ موقف</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <div class="prop-card reveal reveal-delay-2" data-type="فيلا">
+      <div class="prop-card-img">🏠<div class="prop-type-badge">فيلا</div><div class="prop-badge-featured">جديد</div></div>
+      <div class="prop-info">
+        <div class="prop-name">فيلا مودرن بالتجمع</div>
+        <div class="prop-loc">📍 القاهرة الجديدة</div>
+        <div class="prop-price">6,200,000 <span>ج.م</span></div>
+        <div class="prop-specs">
+          <div class="spec">🛏️ 6 غرف</div>
+          <div class="spec">🚿 5 حمام</div>
+          <div class="spec">📐 800 م²</div>
+        </div>
+        <button class="prop-cta">عرض التفاصيل</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-layout">
+    <div class="reveal">
+      <div class="section-eyebrow"><div class="line"></div><span>خدماتنا</span></div>
+      <h2 class="section-title">كل ما<br>تحتاجه</h2>
+      <p class="section-sub">خدمات عقارية متكاملة تحت سقف واحد — من الاستشارة إلى إتمام الصفقة.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal">
+        <div class="svc-icon">🏠</div>
+        <h3>شراء العقارات</h3>
+        <p>نساعدك في إيجاد العقار المناسب بأفضل سعر وموقع في السوق المصري.</p>
+      </div>
+      <div class="svc-card reveal reveal-delay-1">
+        <div class="svc-icon">💼</div>
+        <h3>بيع العقارات</h3>
+        <p>نوفر لك أفضل خدمات تسويق وبيع عقارك بأعلى سعر وأقل وقت.</p>
+      </div>
+      <div class="svc-card reveal reveal-delay-2">
+        <div class="svc-icon">🔄</div>
+        <h3>تبديل العقارات</h3>
+        <p>تبديل عقارك بآخر بسهولة وأمان مع تغطية قانونية كاملة.</p>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon">📋</div>
+        <h3>استشارات عقارية</h3>
+        <p>استشارات متخصصة حول أفضل الاستثمارات العقارية المناسبة لميزانيتك.</p>
+      </div>
+      <div class="svc-card reveal reveal-delay-1">
+        <div class="svc-icon">🏦</div>
+        <h3>تمويل عقاري</h3>
+        <p>نساعدك في الحصول على أفضل خيارات التمويل لشراء عقارك بالتقسيط.</p>
+      </div>
+      <div class="svc-card reveal reveal-delay-2">
+        <div class="svc-icon">📊</div>
+        <h3>تقييم العقارات</h3>
+        <p>تقييم احترافي ودقيق لقيمة عقارك في السوق الحالي بتقرير مفصّل.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-layout">
+    <div class="about-visual reveal">
+      <div class="about-main-card">
+        <div class="about-avatar">👩‍💼</div>
+        <div class="about-name">سارة الحسني</div>
+        <div class="about-title">وسيطة عقارات محترفة · معتمدة</div>
+        <div class="about-tags">
+          <span class="about-tag">+15 سنة خبرة</span>
+          <span class="about-tag">+500 صفقة</span>
+          <span class="about-tag">القاهرة · الإسكندرية</span>
+          <span class="about-tag">معتمدة رسمياً</span>
+        </div>
+      </div>
+      <div class="about-float tr">
+        <div><div class="float-num">4.9⭐</div><div class="float-lbl">تقييم العملاء</div></div>
+      </div>
+      <div class="about-float bl">
+        <div><div class="float-num">2B+</div><div class="float-lbl">قيمة المبيعات</div></div>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <div class="section-eyebrow"><div class="line"></div><span>من أنا</span></div>
+      <h2>خبرة تتحول<br>إلى نتائج حقيقية</h2>
+      <p>أنا سارة الحسني، وسيطة عقارات محترفة بخبرة تزيد عن 15 سنة في السوق العقاري المصري.</p>
+      <p>متخصصة في مساعدة الأفراد والمستثمرين على إيجاد أفضل الفرص العقارية، سواء كان هدفهم الاستثمار أو السكن أو الدخل المتكرر.</p>
+      <p>أتمتع بسمعة قوية وعلاقات واسعة في السوق، مما يجعلني الخيار الأمثل لتحقيق أهدافك العقارية بأقل وقت وأفضل سعر.</p>
+      <div class="creds">
+        <div class="cred">
+          <div class="cred-icon">🎓</div>
+          <div><strong>بكالوريوس إدارة أعمال</strong><span>تخصص تسويق عقاري · جامعة القاهرة</span></div>
+        </div>
+        <div class="cred">
+          <div class="cred-icon">🏆</div>
+          <div><strong>أفضل وسيطة عقارات 2024</strong><span>جائزة الاتحاد المصري للعقارات</span></div>
+        </div>
+        <div class="cred">
+          <div class="cred-icon">🌍</div>
+          <div><strong>تغطية شاملة</strong><span>القاهرة، الجيزة، الإسكندرية والمدن الجديدة</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><div class="line"></div><span>آراء العملاء</span></div>
+    <h2 class="section-title">ماذا قالوا عني؟</h2>
+    <p class="section-sub">+500 عميل سعيد وثّق تجربته معي — إليك بعض ما قالوه.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">سارة ساعدتني أبيع شقتي في أقل من 3 أسابيع بسعر أعلى بكتير من اللي كنت متوقعه. محترفة جداً ومتابعة في كل خطوة.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨</div>
+        <div><div class="testi-name">أحمد السيد</div><div class="testi-role">بائع شقة بالزمالك</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal reveal-delay-1">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">كنت بدور على فيلا بمواصفات محددة وسارة لقتهالي في أقل من شهر. خبرتها في السوق واضحة جداً وعلاقاتها قوية.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div><div class="testi-name">منى إبراهيم</div><div class="testi-role">مشترية فيلا بالتجمع</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal reveal-delay-2">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">استثمرت معاها في 3 عقارات وكل مرة النتيجة أحسن من اللي قبلها. تحليلها للسوق دقيق ونصائحها صح دايماً.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨‍💼</div>
+        <div><div class="testi-name">كريم منصور</div><div class="testi-role">مستثمر عقاري</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div style="position:relative;z-index:1">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="justify-content:center"><div class="line"></div><span>تواصل معي</span></div>
+      <h2 class="section-title" style="color:var(--white)">هل تريد بدء رحلتك العقارية؟</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.5);margin:0 auto 44px">تواصل معي اليوم واحصل على استشارة مجانية. سأساعدك في إيجاد العقار المثالي أو بيع عقارك بأفضل سعر.</p>
+    </div>
+    <div class="contact-btns reveal">
+      <a href="tel:+201000000000" class="c-btn ph">📞 الاتصال المباشر</a>
+      <a href="https://wa.me/201000000000" class="c-btn wa" target="_blank">💬 WhatsApp</a>
+      <a href="mailto:sara@example.com" class="c-btn em">📧 البريد الإلكتروني</a>
+      <a href="#contact" class="c-btn ap">📅 احجز موعد</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">سارة الحسني</div>
+  <div class="footer-copy">© 2024 سارة الحسني — وسيطة عقارات. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
